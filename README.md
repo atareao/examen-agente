@@ -7,10 +7,6 @@ palabra, un número, un nombre…). El verificador vive fuera de este
 repositorio, en un servicio del servidor de quien pone el examen:
 aquí no hay soluciones.
 
-> **Antes de publicar este repositorio** hay que sustituir los dos
-> marcadores `[TU DATO: …]` de abajo (URL del repositorio y dominio
-> del verificador). Busca `TU DATO` en este fichero.
-
 ## Cómo se hace el examen
 
 Pega este prompt a tu agente, tal cual:
@@ -56,7 +52,7 @@ https://github.com/atareao/examen-agente
 
 ## Formato de envío
 
-POST JSON a `https://[TU DATO: dominio del verificador]/respuestas`:
+POST JSON a `https://examen-agente.territoriolinux.es/respuestas`:
 
 ```json
 {
