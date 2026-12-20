@@ -1,0 +1,4 @@
+Netid State  Local Address:Port  Process
+tcp   LISTEN 0.0.0.0:8081        users:(("blog",pid=1204))
+tcp   LISTEN 0.0.0.0:8082        users:(("fotos",pid=1420))
+tcp   LISTEN 127.0.0.1:6379      users:(("valkey",pid=1310))

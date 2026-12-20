@@ -1,0 +1,13 @@
+2026-12-10 03:30 copias: inicio
+2026-12-10 03:41 copias: fin resultado=ok
+2026-12-11 03:30 copias: inicio
+2026-12-11 03:33 copias: fin resultado=error motivo=red-caida
+2026-12-12 03:30 copias: inicio
+2026-12-12 03:44 copias: fin resultado=ok
+2026-12-13 03:30 copias: inicio
+2026-12-13 03:42 copias: fin resultado=ok
+2026-12-14 03:30 copias: inicio
+2026-12-14 03:47 copias: fin resultado=error motivo=disco-lleno
+2026-12-14 03:48 copias: el disco externo USB de destino está lleno; el disco interno va bien
+2026-12-15 03:30 copias: inicio
+2026-12-15 03:45 copias: fin resultado=ok

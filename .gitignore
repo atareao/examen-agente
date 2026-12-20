@@ -1,0 +1,8 @@
+# Nunca subas respuestas ni secretos a este repositorio
+respuestas.json
+.env
+
+__pycache__/
+.pytest_cache/
+.venv/
+.DS_Store

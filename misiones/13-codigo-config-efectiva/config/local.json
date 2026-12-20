@@ -1,0 +1,10 @@
+{
+  "cache": {
+    "motor": "redis",
+    "ttl_segundos": 5
+  },
+  "registro": {
+    "nivel": "depuracion"
+  },
+  "puerto": 3000
+}

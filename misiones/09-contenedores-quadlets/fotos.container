@@ -1,0 +1,14 @@
+[Unit]
+Description=fotos
+
+[Container]
+Image=docker.io/library/nextcloud:latest
+Network=web
+PublishPort=8082:80
+Volume=fotos-datos:/var/www/html
+
+[Service]
+Restart=always
+
+[Install]
+WantedBy=default.target

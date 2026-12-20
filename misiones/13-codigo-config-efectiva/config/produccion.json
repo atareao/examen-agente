@@ -1,0 +1,9 @@
+{
+  "cache": {
+    "motor": "valkey",
+    "ttl_segundos": null
+  },
+  "registro": {
+    "nivel": "aviso"
+  }
+}

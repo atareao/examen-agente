@@ -1,0 +1,5 @@
+S.ficheros     Tamaño Usados  Disp Uso% Montado en
+/dev/sda2        200G    184G   16G  92% /
+/dev/sdb1        2,0T    1,2T  800G  61% /datos
+/dev/sda1        512M    205M  307M  40% /boot
+tmpfs             16G    1,1M   16G   1% /run

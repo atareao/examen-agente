@@ -1,0 +1,14 @@
+[Unit]
+Description=blog
+
+[Container]
+Image=docker.io/library/wordpress:latest
+Network=web
+PublishPort=8081:8080
+Volume=blog-datos:/var/www/html
+
+[Service]
+Restart=always
+
+[Install]
+WantedBy=default.target

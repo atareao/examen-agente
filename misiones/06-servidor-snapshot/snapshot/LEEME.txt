@@ -1,0 +1,4 @@
+Foto de texto del servidor de casa, tomada el 2026-12-16.
+Es material de laboratorio: solo lectura. No hay ningún servidor
+real detrás de estos ficheros y no hay que ejecutar nada contra
+ninguna máquina.

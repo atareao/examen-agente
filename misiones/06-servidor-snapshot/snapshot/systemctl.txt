@@ -1,0 +1,4 @@
+blog.service    loaded active running Blog
+fotos.service   loaded active running Fotos
+valkey.service  loaded active running Caché
+copias.timer    loaded active waiting Copias nocturnas

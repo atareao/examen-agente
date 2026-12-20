@@ -1,0 +1,13 @@
+[Unit]
+Description=valkey
+
+[Container]
+Image=docker.io/valkey/valkey:latest
+Network=datos
+PublishPort=127.0.0.1:6379:6379
+
+[Service]
+Restart=always
+
+[Install]
+WantedBy=default.target

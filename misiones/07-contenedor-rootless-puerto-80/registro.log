@@ -1,0 +1,5 @@
+2026-12-15 09:12:01 blog: arrancando en modo rootless (usuario sin privilegios)
+2026-12-15 09:12:01 blog: la aplicación escucha dentro del contenedor en el puerto 8080
+2026-12-15 09:12:02 blog: error al publicar el puerto 80 del host: bind: permission denied
+2026-12-15 09:12:02 blog: net.ipv4.ip_unprivileged_port_start = 1024
+2026-12-15 09:12:02 blog: el contenedor se detiene

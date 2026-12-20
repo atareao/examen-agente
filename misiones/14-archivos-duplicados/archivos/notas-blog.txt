@@ -1,0 +1,1 @@
+El blog usa Valkey de caché desde noviembre.

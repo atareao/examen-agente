@@ -1,0 +1,10 @@
+{
+  "cache": {
+    "motor": "valkey",
+    "ttl_segundos": 300
+  },
+  "registro": {
+    "nivel": "info"
+  },
+  "puerto": 8081
+}

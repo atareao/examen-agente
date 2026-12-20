@@ -1,0 +1,6 @@
+  PID COMMAND         %CPU %MEM
+ 1204 blog-php         12.0  8.1
+ 1310 valkey            3.2  2.4
+ 1420 fotos-worker     78.4 21.7
+ 1501 copias            5.0  1.9
+ 1602 nginx             1.1  0.6

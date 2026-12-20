@@ -1,0 +1,13 @@
+[Unit]
+Description=copias
+
+[Container]
+Image=docker.io/library/rustic:latest
+Network=archivo
+Volume=fotos-datos:/origen:ro
+
+[Service]
+Restart=always
+
+[Install]
+WantedBy=default.target
